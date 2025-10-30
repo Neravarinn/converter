@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Elegant Gray Theme Colors - Dark Mode -->
+    <color name="md_theme_dark_primary">#FFB3B3</color>
+    <color name="md_theme_dark_onPrimary">#8B0000</color>
+    <color name="md_theme_dark_primaryContainer">#CC0000</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FFE5E5</color>
+    <color name="md_theme_dark_secondary">#4ECDC4</color>
+    <color name="md_theme_dark_onSecondary">#003D3A</color>
+    <color name="md_theme_dark_secondaryContainer">#005F5A</color>
+    <color name="md_theme_dark_onSecondaryContainer">#E0F7F5</color>
+    <color name="md_theme_dark_tertiary">#45B7D1</color>
+    <color name="md_theme_dark_onTertiary">#002A3A</color>
+    <color name="md_theme_dark_tertiaryContainer">#004B5C</color>
+    <color name="md_theme_dark_onTertiaryContainer">#E1F5FE</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_dark_outline">#8C8C8C</color>
+    <color name="md_theme_dark_background">#121212</color>
+    <color name="md_theme_dark_onBackground">#E6E6E6</color>
+    <color name="md_theme_dark_surface">#1A1A1A</color>
+    <color name="md_theme_dark_onSurface">#E6E6E6</color>
+    <color name="md_theme_dark_surfaceVariant">#404040</color>
+    <color name="md_theme_dark_onSurfaceVariant">#C4C4C4</color>
+    <color name="md_theme_dark_inverseSurface">#E6E6E6</color>
+    <color name="md_theme_dark_inverseOnSurface">#2F2F2F</color>
+    <color name="md_theme_dark_inversePrimary">#FF6B6B</color>
+</resources>

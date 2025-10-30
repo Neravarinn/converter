@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Universal Converter</string>
+    <string name="input_hint">Введите запрос для конвертации</string>
+    <string name="convert_button">Конвертировать</string>
+    <string name="results_title">Результаты конвертации</string>
+    <string name="currency_converter">Конвертер валют</string>
+    <string name="physical_converter">Физические величины</string>
+    <string name="geometric_converter">Геометрические величины</string>
+    <string name="error_parsing_input">Ошибка при разборе ввода</string>
+    <string name="error_network">Ошибка сети</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+    <string name="no_results">Результаты не найдены</string>
+    <string name="loading">Загрузка...</string>
+    <string name="retry">Повторить</string>
+    <string name="clear">Очистить</string>
+    <string name="history">История</string>
+    <string name="favorites">Избранное</string>
+    <string name="settings">Настройки</string>
+</resources>
